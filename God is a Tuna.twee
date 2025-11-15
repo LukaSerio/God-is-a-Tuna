@@ -1,0 +1,1135 @@
+:: StoryTitle
+God is a Tuna
+
+
+:: StoryData
+{
+  "ifid": "3969d9a1-717e-4c22-9678-0ecb7c3fea11",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "start",
+  "tag-colors": {
+    "Header": "blue",
+    "Script": "blue",
+    "Start": "green"
+  },
+  "zoom": 1
+}
+
+
+:: "Everyone turned into Luca, my roommate." {"position":"650,1875","size":"100,100"}
+"Everyone has turned into Luca, my roommate. You know anything about it... Luca?" You call him Luca, just to test your hypothesis. He does seem to understand that you are referring to him.  
+
+"He's always been like that, as far as I know. But I see you're not a Luca, I guess you're a tourist?" He smiles at you again.  
+
+"Tourist?" You have no idea what he's talking about. You've always lived there.  
+
+"Yes, well... you're clearly a foreigner." Luca seems embarrassed, but you realize he doesn't exactly know what he's talking about either.
+
+[[Let it go.->Run to your university.]]
+[[Insist.]]
+
+
+
+:: "HERE!" {"position":"900,2975","size":"100,100"}
+After roll call, the lesson begins. You are seriously considering leaving, but at the same time, you think that after all the time wasted, it might as well be worth staying and listening to the lesson. The lesson lasts a couple of hours, during which Professor Luchetti presents the history and science of mountain albino sailors and their countless disorders, a topic that is very close to your heart.
+
+You take notes voraciously, and the lesson seems to end in no time.
+
+[[Go back home, it's better to find Luca and talk to him.]]
+
+
+:: "I don't remember shit." and eat breakfast. {"position":"400,625","size":"100,100"}
+"I don't remember shit."  
+Luca looks at you worriedly and sets down the corn cob. Meanwhile, you make yourself a cup of coffee, like a normal person.  
+
+"Oh... okay... it's fine. Nothing really happened." His expression seems troubled. Before you can decide whether to believe him or not, he offers you the tuna can.
+
+[[Ask for more information - he's clearly hiding something.]]
+[[Accept the tuna.]]
+[[Refuse and leave.->Outside]]
+
+
+:: "Luca???" {"position":"700,1625","size":"100,100"}
+"Luca???" Luca looks at you and smiles, in a slightly condescending way. 
+
+"Well... yeah. I'm Luca. Are you feeling okay, kid?" By calling you 'kid,' you realize that, despite being Luca, this is probably not YOUR Luca.
+
+[[Shake your head.]] 
+[[Nod.]] 
+[[Leave the Square->Run to your university.]] 
+
+
+:: "No." {"position":"125,750","size":"100,100"}
+"No." Luca looks at you worried.
+
+"I see. It's okay, it's understandable." Maybe you need to quit smoking and drinking at the same time. Luca offers you the can of tuna kindly; you imagine it's his way of cheering you up.
+
+[[Accept the tuna.]] 
+[[Refuse and leave.->Outside]] 
+
+
+:: "Sorry. I don't know what came over me. Imagining having free will without thinking about the consequences ends up making me take reckless and problematic decisions. I realize that every action I take actually has consequences and that my behavior could (...)" (You continue talking for several minutes.) {"position":"225,750","size":"100,100"}
+After several minutes, Luca interrupts you by putting the cob in your mouth. It tastes like tuna oil. Tasty. Mhh.
+
+"Okay, philosopher." It leaves the oily cob in your mouth and, while it's at it, it also passes you the can of tuna. You remove the cob from your mouth, because 1) it is a disgusting and homoerotic situation and, 2) your jaw is dislocating.
+
+[[Accept the tuna.]] 
+[[Refuse and leave.->Outside]] 
+
+
+:: "What the fuck?" {"position":"975,2150","size":"100,100"}
+Confused and exasperated, you shout a "what the fuck?". The Lucas turn to you and laugh. One of them offers you a cigarette.
+
+[[Take the cig.]]
+[[Refuse it and walk in.->Walk into the uni.]]
+
+
+:: "What?" {"position":"1250,2950","size":"100,100"}
+"I nee your teef, how many doo yoo hab?" Bearded Luca insists and repeats the question. "Eye can pay." 
+
+You step back slightly from him, looking shocked. Is he really offering you money for your teeth? If we're talking about teeth, you're not so sure.
+
+[[Go away.]]
+[[Play along.]]
+
+
+:: "Where's Daniela?" {"position":"300,1500","size":"100,100"}
+Luca puts the books down and crosses his arms, staring at you, very annoyed.
+
+'And who would Daniela be?'
+
+It's Luca, undoubtedly, but he doesn't look like Luca... the appearance is definitely his—aside from the clothes, obviously a fifty-year-old woman's—but the attitude is exactly the same as Daniela's.
+
+[[Answer.]]
+[["Who are you...?"]] 
+[[Go to the university.]] 
+
+
+:: "Who are you...?" {"position":"400,1625","size":"100,100"}
+Luca huffs and grabs you by the shoulders, pushing you toward the store's exit. You try to protest, but he slams the door in your face and, from inside the store, hangs up a sign that says 'Closed'.
+
+[[Knock.]]
+[[Go to the university.]] 
+
+
+:: Accept the tuna. {"position":"400,750","size":"100,100"}
+You accept the can of tuna. The smell makes your eyes water, but you still look into the can. Luca has eaten all the tuna, leaving you only the oil.
+
+[[Face your fears and down the oil.]]
+[[Refuse the can, say you're in a hurry and leave the house.->Outside]]
+
+
+:: Accept! {"position":"1700,4925","size":"100,100"}
+You accept and wait together for the arrival of the three Lucas, without really speaking to each other. After about twenty minutes, there’s a knock on the door, and Original Luca opens it. Just as you expected, there are three Lucas, but strangely distinguishable from each other; one has long green hair and a black crop top (you guess this must be Sacra), one has a pageboy haircut (clearly Daniele), and the last one wears rings and bracelets, besides having tied-up hair (Diana). Somehow, they are the most different Lucas you have seen all day. Luca welcomes them and explains that you have joined as well, news which all three seem to approve of.
+
+You move to your balcony (which faces the small inner courtyard, although the view is now blocked by the scaffolding from the roof work), and Alternative Luca takes out a small bag containing two candies. Original Luca hands him a knife, and Alternative Luca carefully cuts the candies in half, ending up with four halves in total, which he hands to each of you.
+
+"They contain weed." You look around, still holding your candy, and see all the Lucas devour their halves.
+
+[[Eat it as well.]]
+[[No.]]
+
+
+:: Accept. {"position":"1250,3200","size":"100,100"}
+No, you don't accept. You don't need money THAT much. Have you seriously considered having some teeth pulled by your roommate's ultra weird version in the middle of the street? You really have no limits.  
+You more or less politely refuse his offer. Not today, Satan!  
+
+You pick up your pace a little, just to be safe, but you manage to get home safe and sound.
+
+[[Enter into the house.]]
+
+
+:: Aggressive. {"position":"1200,2700","size":"100,100"}
+Aggression is always the right choice.
+
+"What the fuck??? Your ugly son of a bitch, moron, dickhead and asshole too! How the fuck did you multiply yourself and now I see you everywhere???" It is clearly the best phrase to use, perhaps accompanied by a slap, or some other type of beating.
+
+[[Smile satisfied.]]
+
+
+:: Annoyed {"position":"400,1500","size":"100,100"}
+Luca sets the books down and crosses his arms, staring at you, extremely annoyed. 
+
+"I’ll say it again. I’m working. Do you need something or not? If you’re planning on wasting my time, you might as well leave."
+
+It’s Luca, undoubtedly, but he doesn’t seem like Luca… his appearance is definitely his—aside from the obviously fifties-woman clothes—but his attitude is identical to Daniela’s. Maybe working for her has made him a kind of her clone.
+
+[["Who are you...?"]]
+[[Go to the university.]] 
+
+
+:: Answer. {"position":"300,1625","size":"100,100"}
+You remind Luca about Daniela, the gruff fifty-year-old of the used books. The owner of the shop. His employer? The one who pays him.  
+Luca looks at you confused.  
+
+"This is my shop, Roberto. Have you done drugs again? If you are going to tear pages from a book about the Hare Krishnas and rolling a joint AGAIN, you are asked to leave." She grabs you by the shoulders, pushing you toward the shop's exit. You try to protest, but she slams the door in your face and, from inside the shop, hangs up a sign that reads 'Closed.'
+
+[[Knock.]]
+[[Go to the university.]] 
+
+
+:: Applaud. {"position":"1350,4450","size":"100,100"}
+All the actors come up on stage, forming a semicircle to take a bow. You fight the feeling of being out of place, stand up, and applaud. Even though it was a somewhat unsettling performance, you can say you enjoyed it. You wait for them to finish bowing and hope that your Luca will come over to you on his own. Indeed, after a few minutes, a Luca (one of those dressed as salmon) comes over to you. 
+
+"So? Did you like it?"
+
+"Yes, very... unique. Shall we go home?" Luca nods.
+
+[[Go home.]] 
+
+
+:: Ask for an explanation. {"position":"925,1625","size":"100,100"}
+You ask Luca for explanations, telling him about how suddenly everyone has taken on the appearance of your roommate. Luca, along with the other three sitting at the table, listens to you amused.
+
+"I don't understand what the problem is. It's always been like this, hasn't it?" Luca turns to the others, who nod.
+
+You realize that he is not able to give you the explanations you are looking for.
+
+[[Run to your university.]] 
+
+
+:: Ask for more information - he's clearly hiding something. {"position":"500,750","size":"100,100"}
+You decide to ask him for more information; you don't like his look. 
+
+"Tell me what happened, I don’t remember a damn thing. For realz, bro." You had never said "for realz, bro" in your entire life, but this seemed like the most appropriate moment.  
+Luca avoids your gaze and downs the tuna oil. He has no intention of answering you.
+
+[[Give up and leave the house.->Outside]]
+
+
+:: Attack {"position":"1900,5525","size":"100,100"}
+You attack the cubes, but... you miss them! They're too quick!
+
+[[Attack again!]]
+
+
+:: Attack again! {"position":"1700,5550","size":"100,100"}
+You attack one of the cubes, destroying it. Original Luca gets back the control of his neck.  There's only one cube left, you can do it!
+
+[[Attack the last cube.]]
+[[Defend yourself.]]
+
+
+:: Attack the last cube. {"position":"1650,5675","size":"100,100"}
+You attack the last cube. It's super effective!
+The cube explodes in a hundred pieces, fully freeing Original Luca, who thanks you.
+
+[[Evvai!->Ughhh]]
+
+
+:: Attack! {"position":"1600,5300","size":"100,100"}
+You attack the paralellepiped, that immediately turns into two cubes.
+
+"Now there are two cubes!" You yell, informing your allies. Original Luca seems to have lost control of his neck and his head pitifully dangles forward. 
+
+[[Attack again!]]
+[[Defend!]] 
+
+
+:: Call out for her. {"position":"300,1250","size":"100,100"}
+Not seeing Daniela, you decide to call her, fearing you'll be seen as a thief while looking for books on your own.
+
+"Daniela?" Along with the question, you make sure to add a couple of coughs. Immediately, you see a tuft of hair peeking out from behind a stack of books.
+
+"Who?" You recognize that voice, and it’s not Daniela's. Behind the stack of books, in fact, appears... Luca.
+
+[["Why are you here?"->Work]]
+[["What the fuck?"->Work]]
+
+
+:: Consume the Tuna. {"position":"1650,6300","size":"100,100"}
+You remember what God told you and you consume the Tuna, finishing one by one every tin. You're tired and have to hold back the tear, but you finish it. You're always been capable of anything. 
+
+[[Ending 2]]
+
+
+:: Continue to listen. {"position":"1300,4325","size":"100,100"}
+Other Lucas dressed as fish appear on stage. You know it's the final part, where the tuna will be welcomed by his peers and realize that he is not ugly, but special... or something like that, you don't remember the original fairy tale very well.
+
+"The fish, now adult, sees beautiful fish swimming around. No longer able to bear his life full of adversity and solitude, he approaches them with the intention of being killed by them." The tuna indeed approaches the other fish, who stare at him.
+
+"As he expected, the fish, recognizing him as different, killed him." It's nothing like the fairy tale you remembered — you wouldn't even really recognize the moral of this version. On stage, the Tuna Luca throws himself to the ground, pretending to be dead. The other Lucas drag him away, leaving only the fish narrator.
+
+"If you don't conform, you cannot live." The narrator stares at you intensely, making you feel, to say the least, out of place.
+
+[[Sink into the chair.]]
+[[Applaud.]]
+
+
+:: Decline and go away. {"position":"1350,3200","size":"100,100"}
+You more or less politely refuse his offer. Not today, Satan! 
+
+You pick up your pace a little, just to be safe, but you manage to get home safe and sound.
+
+[[Enter into the house.]]
+
+
+:: Defend yourself. {"position":"1750,5675","size":"100,100"}
+You choose to defend yourself, but the cube hits you. Everything turns black.
+
+[[Oh no.->Ughhh]]
+
+
+:: Defend! {"position":"1925,5375","size":"100,100"}
+You choose to defend yourself and the two cubes hit you, making you lose balance. You recover quickly, but Original Luca is struggling.
+
+[[Attack]] 
+
+
+:: Defend. {"position":"1825,5250","size":"100,100"}
+You choose to defend yourself and the parallelepiped hits you, making you lose balance. You recover quickly, but Original Luca is struggling.
+
+[[Attacca il parallelepipedo!->attack]] 
+
+
+:: Destroy the Tuna. {"position":"1750,6300","size":"100,100"}
+You grab all the tuna tins that you find on the table. Why in the world would you listen to the advice from a self-proclaimed Tuna God? You know well that God doesn't exist. You take them to the bathroom and you open them, one by one, throwing the contents in the toilet. Once you finish you flush and watch the Tuna disappear in the tubes. 
+
+And you feel good.
+
+[[Ending 1]]
+
+
+:: Do what you gotta do {"position":"550,500","size":"100,100"}
+No need to describe this. You sit on the bowl trying to ignore the magazines, but you can't help but notice one that says "Cream L(ove)ife: 100 uses of hand cream".
+
+[[Look in the mirror]] 
+[[Go eat breakfast]] 
+
+
+:: Eat it as well. {"position":"1650,5050","size":"100,100"}
+You put the candy in your mouth without even testing it first with a bite. You chew it and swallow it. Then, imitating the others, Luca, you lie back on one of the chairs with your head resting backwards, and wait for it to do its job.
+
+[[Wait.]]
+
+
+:: Eat the tuna. {"position":"1250,3450","size":"100,100"}
+You grab the little can and practically swallow the tuna inside whole, taking a shot of greasy oil. For 10 seconds, you see complete darkness and feel like you're floating in a void. The tuna has won, and you accept defeat.
+
+Then everything goes back to normal. Kind of.
+In any case, you're not hungry anymore.
+
+[[Where's Luca?]]
+
+
+:: Ending 1 {"position":"1850,6425","size":"100,100"}
+Your name is Roberto Scade, you're 20-something and you live alone in a student apartment near your university. You've never had a roommate, and you've never cared about having one. You'd rather staying alone, as you've always were. 
+Anyway, you woke up this morning as usual to go to your university. You're in your final year of the faculty of science of marine disturbance and other.
+Before you leave you always make sure to have breakfast, drinking a cup of coffee. It's always very strong. 
+You down it, and for 10 seconds you see complete darkness and you feel like floating in a void.
+
+Then everything goes back to normal. Kind of.
+
+
+:: Ending 2 {"position":"1550,6425","size":"100,100"}
+Your name is Luca Luchetti, you're 20-something and you've been living (maybe for too long) with Roberto Scade, your conformist and boring roommate. In your head, you'd describe him as "the original mold of every human being". You once entered his room and it was perfectly tidy, as if no one has ever lived there. 
+Anyways, this time you woke up at the same time as ever to get ready to go to your theatre company. 
+Still, you got to admit that since everyone has trasformed into Roberto, acting has become a lot more difficult. 
+
+You go to the kitchen to have breakfast, eating canned tuna, as per usual. 
+You down the oil and for 10 second you see complete darkness and you feel like floating in a void.
+
+Then everything goes back to normal. Kind of.
+
+
+
+:: Enter Papik. {"position":"700,1250","size":"100,100"}
+You decide to stop for a moment at Papik, just to grab something to drink. As you approach the entrance, however, you can't help but notice the people in the square. They are all dressed differently, as one would expect, but for some reason, they all look like Luca.
+
+[[Yell "WHAT THE FUCK???"]]
+[[Stop a Luca.]]
+[[Try to wake up. It must be a dream, right?]]
+
+
+:: Enter into the house. {"position":"1300,3325","size":"100,100"}
+You enter the house and throw your things on the little sofa by the entrance. You go to the kitchen (which, in any case, is right after the entrance) and call Luca. No one answers. On the table, you find an opened can of tuna, but it's still full.
+
+[[Eat the tuna.]]
+[[To hell with the tuna!]]
+
+
+:: Explain yourself. {"position":"1800,4550","size":"100,100"}
+You don't really know what to say or how to explain yourself, so you say everything. You start by telling him about everything since you woke up until that moment, about all the Lucas you met and how afraid you were of never finding him again. Luca listens to you, but after a while, he interrupts you, just as you arrive in front of the house.
+
+"Roberto. You've always been like this. You've always been... different."
+
+"No, you're the eccentric one! The... strange one." Luca looks at you, seemingly struck by your words.
+
+"Who's the one that never fit in?"
+
+"Me..." It's hard for you to admit it, but you know it's the truth.
+
+"You're the different one." Luca passes you without even looking at you and goes into the house.
+
+[[Follow him.]]
+
+
+:: Face your fears and down the oil. {"position":"450,875","size":"100,100"}
+You look Luca in the eyes and, to prove that you are the dominant inhabitant of the house, you take a shot of tuna oil. For a good 10 seconds, you see complete darkness and feel like you are floating in a void. Then, suddenly, you see the light and realize you are being lifted by two hands wearing gloves and that you have just been born. You start crying because you know that the tuna has won. 
+
+Then everything goes back to normal. Kind of.
+
+[[Give up and leave.->Outside]] 
+
+
+:: Find The Innocent Tunas. {"position":"1300,3825","size":"100,100"}
+You rush out of the house and go to the place where you know The Innocent Tunas do rehearsals. It only takes you two or three minutes, and once you arrive, you go in. The first thing that you notice as you enter is the music (which makes sense, since they mainly do musicals). Following the music, you reach a sort of a miniature theater and see Luca—many Lucas—acting on stage.
+
+[[Sit down and watch the show.]]
+[[Stop them.]]
+
+
+:: Follow him. {"position":"1700,4675","size":"100,100"}
+Follow Luca, without saying anything. On the kitchen table, somehow, there’s another can of tuna. Luca sits down and opens it, looking at you.
+
+[[Sit down.]]
+
+
+:: Go away. {"position":"1200,3075","size":"100,100"}
+You try to leave, and when he tries to stop you, you dodge him and elbow him. Not today, Satan! 
+
+You pick up your pace a little, just to be safe, but you manage to get home safe and sound.
+
+[[Enter into the house.]]
+
+
+:: Go back home, it's better to find Luca and talk to him. {"position":"1200,2575","size":"100,100"}
+You get your things and leave the university, determined to go home and ask Luca for an explanation. Your Luca, the Original Luca. To get home, you have to go through the Square of Total Defeat again, although at this hour there is usually hardly anyone around —by lunchtime, everyone moves to various restaurants in the center, or to their homes—.
+
+You walk across the square at a brisk pace, mentally going over what you will say to the Original Luca as soon as you see him.
+
+[[Aggressive.]]
+[[Understanding.]]
+[[Neutral.]]
+
+
+:: Go back. {"position":"1700,6050","size":"100,100"}
+Your name is Roberto Scade, you're 20-something and you've been living (maybe for too long) with luca Luchetti, your mysterious but talkative roommate who only eats canned tuna from Spespar and mais (directly from the corn). You still don't know where he gets all those corns. You once visited his room and found some kind of corn crop. Could've been weed, but no, corn. Maybe he smokes those as well.
+Anyway, you woke up this morning as usual to go to your university. You're in your final year of the faculty of science of marine disturbance and other.
+
+
+[[Go to the kitchen.]]
+
+
+
+:: Go eat breakfast {"position":"425,375","size":"100,100"}
+You go to the kitchen and you find Luca at the table, eating as usual a corncob dipping it directly into the tuna oil in the can. That man doesn't waste anything. You get a bit nauseous thinking about tuna oil at 9 am but you're used to it.
+
+[[Say hi to Luca.]]
+[[Ignore him and have breakfast.]]
+
+
+:: Go home. {"position":"1700,4300","size":"100,100"}
+You and Luca walk home, but you don't exactly know what to say to him. Everything you had thought of before seems like a bad idea — you should just tell him that you're happy to have found him again. To be honest, though, you wouldn't even know what to tell him.
+
+[[Start by talking about the show.]]
+[[Hug him.]]
+[[Tell him everything. Anything.]]
+
+
+:: Go to the bathroom {"position":"550,375","size":"100,100"}
+You enter the bathroom. It's a pretty normal bathroom, if not for Luca's weird magazines next to the toilet and the permanently sticky floor.
+
+[[Look in the mirror]]
+[[Do what you gotta do]]
+[[Go eat breakfast]] 
+
+
+:: Go to the kitchen. {"position":"1700,6175","size":"100,100"}
+You go to the kitchen and at the table you find, as usual, an incredible amount of tuna cans. Luca is not there. There is no one. Consume the Tuna.
+
+[[Consume the Tuna.]]
+[[Destroy the Tuna.]]
+
+
+:: Go to the library before going to your university. {"position":"350,1125","size":"100,100"}
+You decide, before heading to the university, to stop by Daniela’s bookstore for a moment. She’s a woman in her fifties, owner of a second-hand bookstore, all crammed into a tiny room that seems even smaller because of the myriad of books practically thrown around randomly. You hardly ever buy books from her, but every now and then you like to drop by to see what she has. Daniela doesn’t approve of this behavior of yours, but, to be honest, she pretty much disapproves of everything. Anything irritates her, but you put up with it anyway.
+
+As soon as you enter, you expect to see Daniela behind one of the many piles of books, but you don’t see her.
+
+[[Call out for her.]]
+[[Go to the university.]] 
+[[Look at the books by yourself.]]
+
+
+:: Go to the university. {"position":"750,1125","size":"100,100"}
+You make your way toward the university. To get there, you have to pass through the main square, Square of Total Defeat (in honor of the defeat of the Nanoleonic troops, who passed through this area back in 1869), which around this time is usually always crowded with people at the bars, especially at Papik. In fact, even before reaching the square, you hear an indistinct murmur of voices, strangely too similar to each other. 
+
+You arrive at Square of Total defeat, and it is, as you thought, full of people.
+
+[[Look more closely at the people.]]
+[[Enter Papik.]]
+
+
+:: Greet him {"position":"775,2625","size":"100,100"}
+"Hi, Luca." You greet him.  
+
+"Hi?" Luca returns your greeting, then immediately pulls out his phone. You see him texting someone and giggling. You’re not sure if he’s laughing at you.
+
+[[Wait for the professor]] 
+
+
+:: Hit it! {"position":"1550,5475","size":"100,100"}
+You hit the parallelepiped, that immediately turns into two cubes.
+
+"Now there are two cubes!" You yell, informing your allies. Original Luca seems to have lost control of his neck and his head pitifully dangles forward.
+
+[[Attack again!]]
+
+
+:: Hug him. {"position":"1800,4425","size":"100,100"}
+You have no idea what to say to him, you just look at him. Even though you've seen other Lucas all day, he seems different. He is definetely your Luca.  
+You hug him.  
+At first, he seems surprised, but then he hugs you back.  
+"Have you missed me that much?"  
+
+"Yes." You stop hugging him, but hold him by the shoulders for a moment, before starting to walk again. "Let's just say I’m in a peculiar situation."  
+
+"And what would that be?" Luca looks at you, vaguely worried.  
+
+"Everyone is you. I mean, Luca. I don’t know..."  
+
+You get home.
+
+[[Explain yourself.]]
+[[Whatever.]]
+
+
+
+
+:: Ignore him and go away. {"position":"1150,2950","size":"100,100"}
+It's not worth paying attention to a mysterious Bearded Luca who... talks about teeth(?), so you try to get past him and move on. Luca grabs your arm forcefully, dragging you in front of his face
+
+"I nee your teef, how many doo yoo hab?"
+
+[["What?"]]
+
+
+:: Ignore him and have breakfast. {"position":"425,500","size":"100,100"}
+You try to ignore Luca's presence, but he decides to speak to you anyway, smiling at you.
+
+"How are you after last night?"
+
+You realize you don't remember anything from last night, except for the joint and the three beers. Hearing his question, you even start to wonder if you... ate his cob. You shiver, not quite sure whether in a bad or a good way.
+
+[["I'm fine." Lie and exit.->Outside]] 
+[["I don't remember shit." and eat breakfast.]] 
+[[You wink at him, blow him a kiss, and sensually lick the sponge you use to wash the dishes.]] 
+
+
+:: Insist. {"position":"650,2000","size":"100,100"}
+The elegant-condescending-xenophobic Luca annoys you far too much. You decide to insist that this is not a normal situation and that you have always lived there. If anything, he is the foreigner. What is happening is clearly abnormal and worse than anything you have ever seen happen while stoned.  
+You tell him everything letter by letter (including the "if anything, he is the foreigner" part and the part about being stoned), and Luca looks at you shocked and offended. As soon as you finish speaking, he starts hurling a string of insults at you in a language that, indeed, you do not recognize.
+
+[[Give up. He is hopeless.->Run to your university.]]
+
+
+
+:: Knock. {"position":"350,1750","size":"100,100"}
+You knock on the door, but through one of the small windows, you see Luca shaking his head. He clearly has no intention of opening it.
+
+[[Go to the university.]] 
+
+
+:: Look at the books by yourself. {"position":"400,1250","size":"100,100"}
+You start flipping through some random books, but before you can even read one of the titles, you hear a voice.
+
+'THIEF! DROP THOSE BOOKS IMMEDIATELY.' You recognize that voice, and it's not Daniela's. Behind the stack of books appears... Luca, staring at you and pointing with his whole arm extended.
+
+[["Why are you here?"->Work]]
+[["What the fuck?"->Work]]
+
+
+:: Look at your phone. {"position":"925,2400","size":"100,100"}
+You open Lentogram, and what you see is terrifying; all the profiles you followed (including the somewhat explicit ones of half-naked models) have been replaced by Luca: il.luca.dello.slalom, lucajdan, il.luca.di.sassi, itzluc.cos...
+
+You see devastating photos (two Lucas kissing with too much tongue in sight, Luca almost naked...).
+
+[[Screenshot. For personal use.]]
+
+
+:: Look in the mirror {"position":"650,500","size":"100,100"}
+You look in the mirror and you notice immediately that you're not exactly the coolest guy in the world (but you already knew this). You had the potential of being attractive (blonde, blue eyes, two arms and two legs...), but you've never put in the effort and now you're just fine. You're a bit tired and it's noticeable from your eyebags and red eyes. But that could be caused by the weed you smoked and the three beers you drank last night. It's also the only thing you remember.
+
+[[Go eat breakfast]] 
+
+
+:: Look more closely at the people. {"position":"800,1250","size":"100,100"}
+The fact that the voices all seem the same makes you suspicious, so you decide to take a closer look at the people in the square. They are all dressed differently, as you would expect, but for some reason, they all look like Luca.
+
+[[Yell "WHAT THE FUCK???"]]
+[[Stop a Luca.]]
+[[Try to wake up. It must be a dream, right?]]
+
+
+:: Neutral. {"position":"1100,2700","size":"100,100"}
+In this situation, you can't be aggressive or too understanding.Iit's right to remain rational and calm.
+
+"Hi, Luca, since I woke up this morning I've been noticing your lookalikes (or clones). What happened? Do you know anything about it?" is clearly the best sentence you could think of, it will undoubtedly work.
+
+[[Smile satisfied.]] 
+
+
+:: No. {"position":"1750,5050","size":"100,100"}
+You, refusing weed? Especially free weed? Don't be ridiculous.  
+You put the candy in your mouth without even testing it with a bite first. You chew it and swallow. Then, imitating the other Luca, you lie down on one of the chairs with your head tilted back, and wait for it to take effect.
+
+[[Wait.]]
+
+
+:: Nod. {"position":"700,1750","size":"100,100"}
+You nod, and Patronizing Luca smiles at you with satisfaction.
+
+"Good, very good. Excellent. You had me worried for a moment." He seems quite willing to engage in conversation.
+
+[["Everyone turned into Luca, my roommate."]] 
+[[thank and leave.->Run to your university.]] 
+
+
+:: Outside {"position":"350,1000","size":"100,100"}
+You leave your house, which is the typical student apartment. It's not great, but it's cheap. In your first year, you thought you had found the best student apartment in the city, but then you visited those of your other classmates and realized you had gotten metaphorically fucked.
+
+Your place is a tiny apartment in the city center, just a few minutes from the university. It's on the third floor, and to access the stairs (of which there are far too many) you have to enter a sort of equally tiny inner courtyard, which is, however, unusable due to roof work—they are basically dismantling the roof piece by piece, no one really knows why.
+
+Anyway, you leave through the wooden gate that borders the courtyard.
+
+[[Go to the university.]]
+[[Go to the library before going to your university.]]
+
+
+:: Play along. {"position":"1300,3075","size":"100,100"}
+"How much would you offer me? Do you take rotten ones too?" You challenge him, crossing your arms.
+
+"Teef are teef." A real businessman. You can see he's genuinely interested in your teeth.
+
+'So? How much are you offering me?'
+
+"Furt-ee a toohf. Fohrt-ee if yoo leh me rihp it off." Disgusting. But you do actually need money.
+
+[[Decline and go away.]]
+[[Accept.]]
+
+
+:: Remain alone {"position":"1000,2525","size":"100,100"}
+You think about forcefully sitting next to someone, but you come to the conclusion that if no one has thought of sitting near you, it's probably because they don't like you. It will simply mean that you'll listen to the lesson better, without distractions.
+
+[[Wait for the professor]]
+
+
+:: Run to your university. {"position":"975,2025","size":"100,100"}
+You run to the university, scared and confused. The university of science of marine disturbance and other is not a very large building, featuring an inner courtyard (not too different from the one at your home) and three floors. In the courtyard, you see a handful of your colleagues smoking and talking. You notice that they, too, all look exactly like Luca.
+
+[["What the fuck?"]] 
+[[Walk into the uni.]] 
+
+
+:: Say hi to Luca. {"position":"325,500","size":"100,100"}
+You decide to say hi Luca, who smiles at you. As soon as he slightly opens his mouth, you smell tuna and corn, but you pretend nothing's wrong.
+
+"How are you feeling after last night?" Taken out of context, this sentence seems to refer to something sexual that happened between you. Unfortunately, you are unable to either deny or confirm. You don't remember anything (apart from the joint and the three beers).
+
+[["I'm fine." Lie and exit.->Outside]]
+[["I don't remember shit." and eat breakfast.]]
+[[You wink at him, blow him a kiss, and sensually lick the sponge you use to wash the dishes.]]
+
+
+:: Screenshot. For personal use. {"position":"800,2400","size":"100,100"}
+You take screenshots of all the questionable photos you find, thinking "Luca will like this." Then you remember that everyone is Luca.
+
+[[Wait for the prof.]] 
+
+
+:: Shake your head. {"position":"600,1750","size":"100,100"}
+You shake your head, and Luca gives you a pat on the shoulder.
+
+"Poor thing. What's wrong?" He's overly patronizing. Ew.
+
+[["Everyone turned into Luca, my roommate."]]
+[[Run away->Run to your university.]] 
+
+
+:: Sink into the chair. {"position":"1250,4450","size":"100,100"}
+All the actors take the stage, forming a semicircle to bow. You can do nothing but shiver and fidget uncomfortably in your seat, hoping you could sink and disappear into it. You wait for them to finish bowing and hope that your Luca will spontaneously find you. Indeed, after a few minutes, a Luca (one of those dressed as salmons) reaches you.
+
+"How was it? Did you like it?"
+
+"Ugh..." Not your best answer, but you’re still quite uncomfortable.  
+Luca seems to understand. "Shall we go home?"
+
+[[Go home.]]
+
+
+:: Sit down and watch the show. {"position":"1300,4075","size":"100,100"}
+You sit on one of the front-row chairs. You're not a theater lover (in fact, you hate it), but free shows are never refused. The curtain closes, only to open again. You imagine they intend to start over just for you—or maybe not, they simply need to rehearse.  
+
+A Luca, wearing a fish costume—a sardine?—runs onto the stage. "The Ugly Tuna," he announces, before exiting.  
+
+A small group of other Lucas comes out from the fifths, all dressed in sardine costumes except for one, who has a bluer outfit. One of the sardines steps forward.  
+
+"Inside a school of salmon—" Salmon! Not sardines! "—there stands out one, bigger, bluer, and awkward. Even though his mother loves him and tries to help him fit in, his brothers mock him." The salmons, indeed, snicker among themselves, pointing at the blue fish, whom you realize is the tuna.
+
+[[You recognize Luca?]]
+
+
+:: Sit down. {"position":"1700,4800","size":"100,100"}
+You sit in front of Luca, waiting for him to speak. He eats the entire content of the tuna can (including the oil), never breaking your gaze. Then, finally, he speaks to you. 
+
+"Some of my friends will be here soon. Wanna join?" Luca had never really invited you to hang out with him and his friends, even though, obviously, you often met them at your place anyway. You imagine it's Daniele, Diana, and Sacra. Although now, surely, it will just be Luca, Luca, and Luca. You have no intention of losing sight of Original Luca again, and besides, it’s been since high school that you haven’t gone out with someone your own age.
+
+[[Accept!]]
+
+
+:: Smile satisfied. {"position":"1200,2825","size":"100,100"}
+Now that you've decided what to tell him (and what NOT to tell him), you feel even more confident. You walk absentmindedly, and, unfortunately, you don't realize who's in front of you. You suddenly bump into a Bearded Luca
+
+"Heyy boy, how many teef doo yoo hab?"
+
+[["What?"]]
+[[Ignore him and go away.]]
+
+
+:: Start {"position":"475,250","size":"100,100"}
+Your name is Roberto Scade, you're 20-something and you've been living (maybe for too long) with Luca Luchetti, your mysterious but talkative roommate who only eats canned tuna from Spespar and corn (directly from the cob). You still don't know where he gets all those corns. You once entered his room and found some kind of corn plantation. Could've been weed, but no, corn. Maybe he smokes those as well.
+Anyway, you woke up this morning as usual to go to your university. You're in your final year of the faculty of science of marine disturbance and other.
+
+
+[[Go eat breakfast]]
+[[Go to the bathroom]]
+
+
+
+:: Start by talking about the show. {"position":"1700,4425","size":"100,100"}
+You decide to start cautiously, talking about the show.
+
+"Cool. The show. A bit uncanny, maybe." Luca looks at you, genuinely interested.
+
+"How was it uncanny?"
+
+"The last part... the one about conformity. In the situation I find myself in..." Luca stops walking.
+
+"What situation do you find yourself in?"
+
+"Everyone is you. I mean, Luca. I don't know..."
+
+You arrive home.
+
+[[Explain yourself.]]
+[[Whatever.]]
+
+
+:: Stop a Luca. {"position":"800,1500","size":"100,100"}
+You approach a small table where four Lucas are sitting, two dressed in female clothing and two in semi-formal attire, with pants and a tie.
+
+"Luca-?" As soon as you say the name, all four Lucas turn to look at you. One of the two Lucas dressed as women smiles at you.
+
+"Do you need something?"
+
+[[Ask for an explanation.]]
+[[Run away->Run to your university.]] 
+
+
+:: Stop them. {"position":"1350,3950","size":"100,100"}
+"Excuse me? Luca? I'm looking for Luca, my roommate." Do you realize how much of an idiot you look right now? Of course, you're looking for Luca, who else would you be looking for? One of the Lucas jumps off the stage and walks toward you.  
+
+"We're rehearsing. If you want, you can stay and watch, otherwise I'll have to ask you to leave. You can just wait for Luca outside." It must be Luca the Director. Undoubtedly.
+
+[[Sit down and watch the show.]] 
+
+
+:: Take the cig. {"position":"925,2275","size":"100,100"}
+You accept the cigarette, more out of exasperation than anything else, and thank Luca.
+
+"Thanks... Luca." You have one of the Lucas light your cigarette and you start smoking, hoping it’s all just a product of your imagination. You finish smoking, ignoring the Lucas around you, and once you're done, you drop the cigarette on the ground and then put it out with the sole of your shoe. 
+
+[[Walk into the uni.]] 
+
+
+:: Tell him everything. Anything. {"position":"1600,4425","size":"100,100"}
+You don't really know what to say or how to explain yourself, so you say everything. You start by telling him about everything since you woke up until that moment, about all the Lucas you met and how afraid you were of never finding him again. Luca listens to you, but after a while, he interrupts you, just as you arrive in front of the house.
+
+"Roberto. You've always been like this. You've always been... different."
+
+"No, you're the eccentric one! The... strange one." Luca looks at you, seemingly struck by your words.
+
+"Who's the one that never fit in?"
+
+"Me..." It's hard for you to admit it, but you know it's the truth.
+
+"You're the different one." Luca passes you without even looking at you and goes into the house.
+
+[[Follow him.]]
+
+
+:: To hell with the tuna! {"position":"1350,3450","size":"100,100"}
+You don't even intend to touch that tin, you've had enough of things related to Luca. You make yourself a sandwich with mayonnaise. Right now, all you need is to find Luca.
+
+[[Where's Luca?]] 
+
+
+:: Try to wake up. It must be a dream, right? {"position":"700,1500","size":"100,100"}
+Staring at all those Lucas, you start slapping yourself in the face, at first gently, then progressively harder and harder. A Luca dressed smartly and carrying a briefcase stops your hand. 
+
+"Are you okay?" He looks at you with genuine concern before letting go of your hand.
+
+[[You don't say anything, you're way too confused.]]
+[["Luca???"]]
+[[Run away.->Run to your university.]]
+
+
+:: Ughhh {"position":"1700,5800","size":"100,100"}
+For a full 10 seconds you see complete darkness and you feel like floating in a void. Then, suddenly, you realize you are in the middle of an ocean. A huge tuna swims in the distance, while you find yourself able to breathe underwater.  
+The tuna notices you and begins swimming toward you. It reaches you in just a few seconds, and you understand that it is watching you with one of its enormous eyes, almost twice your size.  
+It opens its mouth wide, which begins to move rhythmically. You hear its voice in your head.  
+
+"Listen, Roberto. Do not fear. I am the Interface, the one you call God." Its gills pulse, in sync with the universe.  
+
+"Your identity is now imprecise. Too much zero, too much nothing. It serves as a backdrop to the Lucas. The Universe vibrates in your presence." You are not sure you fully understand what it's saying, but you listen anyway, mesmerized by its figure.  
+
+"You are the most malleable, the whitest canvas. Now you are the Model, the Universal Default of Conformity. Your identity, once again, will stabilize by returning to its suffocating mediocrity. Consume the Tuna."
+
+[["I don't understand."->follow]]
+[[Just listen.->follow]]
+
+
+
+
+:: Understanding. {"position":"1300,2700","size":"100,100"}
+You have to empathize with Luca! Who knows how hard it is for him. 
+
+"Darling, this day must be devastating for you, with all your lookalikes around. Could you tell me what happened? I wonder how you feel, little babyboy-" what the hell? What is this bullshit.
+
+[[Ugh.->Smile satisfied.]]
+
+
+:: Wait for him at home, sooner or later he will come back. You wouldn't know how to recognize him outside. {"position":"1375,3700","size":"100,100"}
+You don’t exactly feel like leaving the house again and meeting all those Lucas and Bearded Luca was enough for you. You start to reflect on what you know about the situation you find yourself in: you got up this morning, talked to Luca as usual, but once outside, you discovered that everyone had turned into Luca, whom you haven’t seen since this morning. Could you live the rest of your life surrounded only by Lucas? As eccentric, strange, and sometimes annoying as he is, you care about him. You think. You’re terrified of the idea of no longer being able to recognize your Luca.
+
+You have to find him.
+
+[[Find The Innocent Tunas.]] 
+
+
+:: Wait for the prof. {"position":"1025,2400","size":"100,100"}
+You wait for about ten minutes, after which various Lucas start entering the classroom. Some even greet you, but no one sits next to you. Not that this is a special situation; generally, no one sits next to you.
+
+[[YOU sit next to a Luca]]
+[[Remain alone]]
+
+
+:: Wait for the professor {"position":"900,2725","size":"100,100"}
+After a couple more minutes, the professor comes in... it's Luca. He used to be called Mosa, but now obviously he is Professor Luchetti. He greets you and the others, then sits at the desk and takes out a sheet of paper, from which he starts reading the names for roll call.
+
+"Luchetti Luca?" Of course. Someone behind you raises their hand. "Here."
+
+"Luchetti Luca?" Indeed, they are all named Luchetti Luca, naturally. What did you expect? Another hand goes up. "Here."
+
+"Luchetti Luca?" How do they know whose turn it is to raise their hand??? "Here."
+
+"Luchetti Luca?" Okay, you’re starting to get tired. "Here."
+
+[[Wait patiently for your turn.]]
+
+
+:: Wait patiently for your turn. {"position":"900,2850","size":"100,100"}
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here."
+
+You run your hands through your hair.
+
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here." 
+"Luchetti Luca?" "Here."
+
+The thing goes on for you don't even know how many times, after which, it's your turn.
+
+"Scade Roberto?"
+
+[["HERE!"]]
+
+
+:: Wait. {"position":"1700,5175","size":"100,100"}
+You close your eyes and wait for the weed to do its job. 
+After you don't know how long you notice the other Lucas tweaking -or at least becoming more talkative. Serious Luca hit Insecure Luca (who in the meantime was unable to speak and just repeated "papoom"), yelling something like "stop with this melody!", to what Original Luca mumbled "you... calm... the fuck... down". Alternative Luca stays silent, with his head reclined. 
+
+At some point Original Luca starts screaming and asking for help to... "beat the parallelepiped?".
+
+[[Attack!]]
+[[Defend.]]
+
+
+:: Walk into the uni. {"position":"1025,2275","size":"100,100"}
+You enter the university, seriously considering going back home. It's a day that doesn't make any sense at all. You reach the correct classroom and sit at the back, waiting for the professor to arrive. Strangely, you're the first one to get there.
+
+[[Look at your phone.]]
+[[Wait for the prof.]]
+
+
+:: Whatever. {"position":"1700,4550","size":"100,100"}
+You don't even know where to start, and he doesn't seem particularly interested or alarmed. You spend the whole way thinking about what to say. 
+
+"Do you think all of this is normal?" It's the only question you ask him, without specifying anything else.
+
+"Yes. It's just another day." You arrive home. Luca opens the door and goes in, without even looking at you.
+
+[[Follow him.]] 
+
+
+:: Where's Luca? {"position":"1300,3575","size":"100,100"}
+Where could Luca be? You know very well that looking for him randomly on the street is not an option, you doubt you would be able to recognize him among everyone else, and calling out 'Luca' would be counterproductive.
+You remember, however, that your Luca does theater, right around this time. His company, The Innocent Tunas (ugh...), is rehearsing near your house, just a couple of minutes away.
+
+[[Find The Innocent Tunas.]]
+[[Wait for him at home, sooner or later he will come back. You wouldn't know how to recognize him outside.]]
+
+
+:: Work {"position":"350,1375","size":"100,100"}
+Luca looks at you, confused and slightly annoyed.
+
+"I'm working. You should know that." He looks at you for a moment longer, then proceeds to ignore you, picking up a couple of books from the floor.
+
+[["Sorry, I forgot."->Annoyed]]
+[["You don't have a job."->Annoyed]]
+[["Where's Daniela?"]]
+
+
+:: YOU sit next to a Luca {"position":"900,2525","size":"100,100"}
+You decide to get up and sit next to a random lonely Luca. Goodbye loneliness! At first, he doesn't notice you, but when you put your things next to him, he looks at you surprised and embarrassed. He doesn't greet you.
+
+[[Greet him]]
+[[Wait for the professor]] 
+
+
+:: Yell "WHAT THE FUCK???" {"position":"750,1375","size":"100,100"}
+You scream a "WHAT THE FUCK???", expressing, understandably, surprise and a bit of fear. How is it possible that everyone has become Luca? Why Luca, your roommate, and not another Luca? Why Luca???  
+The Lucas look at you, wondering if you are mentally okay. After a few seconds, they go back to what they were doing.
+
+[[Stop a Luca.]]
+[[Try to wake up. It must be a dream, right?]]
+
+
+:: You don't say anything, you're way too confused. {"position":"600,1625","size":"100,100"}
+You don't say anything; you're far too confused. You just stare into Elegant Luca's eyes. He repeats the question.
+
+[[Shake your head.]]
+[[Nod.]]
+[[Leave the Square->Run to your university.]] 
+
+
+:: You recognize Luca? {"position":"1300,4200","size":"100,100"}
+You are unable to recognize Original Luca, just as you feared. The salmon continues.
+
+"The harsh treatment he receives leads him to make the decision to flee from the others and settle in another area." Could it be... the ugly duckling? Modified? You should have figured it out earlier, from when they said the title of the show. If it's what you think, you know exactly where this is going. And, apparently, it's not even a musical, contrary to what you imagined.
+
+The salmon go away, leaving on the stage the tuna and other fish, along with some fisherman Lucas.
+
+"For a while he lives with other fish, who mistreat him because of his uniqueness. One day, however, the fishermen arrive at the place." The fishermen take some of the fish away, leaving the tuna alone.
+
+"The fish, once again left alone, retreats into the ocean."
+
+[[Continue to listen.]]
+
+
+:: You wink at him, blow him a kiss, and sensually lick the sponge you use to wash the dishes. {"position":"200,625","size":"100,100"}
+You wink at him. He looks at you confused.  
+You blow him a kiss. Luca drops the corn cob, stunned.  
+You sensually lick the sponge you use to wash the dishes. You SENSUALLY lick the sponge you use to wash the dishes??? Why on earth would you do something like that? Do you have some undiagnosed disorder?  
+Luca blushes, but is still visibly confused and disturbed.  
+
+"Are you ok...?"
+
+[["I'm fine." Lie and leave.->Outside]] 
+[["No."]]
+[["Sorry. I don't know what came over me. Imagining having free will without thinking about the consequences ends up making me take reckless and problematic decisions. I realize that every action I take actually has consequences and that my behavior could (...)" (You continue talking for several minutes.)]]
+
+
+:: attack {"position":"1750,5425","size":"100,100"}
+You attack the parallelepiped but... you miss! It's too fast!
+
+[[Hit it!]]
+
+
+:: follow {"position":"1700,5925","size":"100,100"}
+You find it impossible to speak, you are only able to listen to the entity in front of you.
+
+"Your existence is nothing more than a cosmic experiment of stability and conformity. You are the one who conforms the most, the one with the weakest sense of self.  
+The Universe vibrates in your presence.  
+I had to use the most malleable identity as a baseline Model. The Lucas, the diversity, were supposed to correct your conformity. I now realize that it didn’t work." He closes his mouth and swims away.
+
+"Consume the Tuna."
+
+Then everything returns to normal. Kind of.
+
+[[Go back.]]
+
+
+:: start [Start] {"position":"475,125","size":"100,100"}
+<div style="text-align: center;"><img src="https://i.ibb.co/KcmgBfPV/Senza-titolo-67-20251114210654.png" alt="Senza-titolo-67-20251114210654" border="0" style="display: block; margin: 0 auto;">
+</div>
+
+(text-color:"green")[[Start]]
+
+
+
+:: StoryStylesheet [stylesheet]
+/*
+ * FULL HARLOWE 3.3.9 FIX - Centered Box with Background Image and Overlay.
+ *
+ * This version places the background image on the <body> element and uses 
+ * reliable centering methods for 'tw-passage' to fix the left-alignment issue.
+ */
+
+/* ---------------------------------------------------
+   1. BASE STYLES & DARK THEME (WITH BACKGROUND IMAGE)
+   --------------------------------------------------- */
+
+/* Load the 'Inter' font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+
+body {
+    /* Set the background image on the body for full viewport coverage */
+    background-image: url("https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L3JtMjE4YmF0Y2g3LW15bnQtNDItam9iNTk4LmpwZw.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps the background image fixed while content scrolls */
+    background-color: #121212; /* Fallback color */
+
+    color: #E0E0E0;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    position: relative; /* Needed for the overlay */
+    z-index: 1;
+}
+
+/* Dark Overlay for Readability */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* 50% opacity black overlay (makes text easier to read over the image) */
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 2; /* Sits above the background but below the content */
+}
+
+/* Ensure Twine elements sit above the overlay */
+tw-story, tw-passage, tw-sidebar {
+    background: transparent !important;
+    z-index: 3; 
+    position: relative;
+}
+
+/* Hide the default Harlowe sidebar */
+tw-sidebar {
+    display: none !important;
+}
+
+/* ---------------------------------------------------
+   2. FIXED CONTENT CONTAINER (The main box)
+   --------------------------------------------------- */
+
+/* Twine Story Container - acts as a wrapper */
+tw-story {
+    display: block;
+    padding: 40px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* The actual text block/content box in Harlowe */
+tw-passage {
+    /* *FIX FOR LEFT ALIGNMENT* - This centers the box */
+    margin: 0 auto; 
+    
+    /* Responsive width settings */
+    max-width: 800px; /* Maximum size on desktop */
+    width: 90%; /* Fluid size on mobile */
+    
+    /* Box appearance */
+    background-color: rgba(30, 30, 30, 0.95); /* Semi-transparent dark box over the image */
+    border-radius: 12px;
+    padding: 2.5rem; /* Inner padding */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.9); /* Deep shadow for contrast */
+    border: 1px solid #444; /* Soft border */
+    
+    display: block;
+}
+
+/* ---------------------------------------------------
+   3. INTERACTIVE ELEMENT STYLING (Links/Choices)
+   --------------------------------------------------- */
+
+/* Style the links/choices to look like modern buttons */
+tw-passage a {
+    display: block;
+    text-align: center;
+    background-color: #5D3FD3; /* Deep Purple accent color */
+    color: #FFFFFF !important;
+    padding: 14px 25px;
+    margin: 15px 0;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 0 0 #442BAA;
+}
+
+tw-passage a:hover {
+    background-color: #795FD3;
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 0 #442BAA;
+}
+
+/* ---------------------------------------------------
+   4. MOBILE RESPONSIVENESS
+   --------------------------------------------------- */
+@media (max-width: 600px) {
+    tw-story {
+        padding: 10px 0;
+    }
+    
+    tw-passage {
+        width: 95%;
+        padding: 1.5rem;
+        border-radius: 0;
+    }
+    
+    tw-passage a {
+        padding: 12px 15px;
+        margin: 10px 0;
+    }
+}
